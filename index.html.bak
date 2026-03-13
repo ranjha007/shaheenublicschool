@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b1f3a" />
+  <meta name="title" content="Shaheen Public School (Middle School)  Admissions Open | Khanpur Road, Pakistan" />
+  <meta name="description" content="Shaheen Public School Middle School on Khanpur Road, Pakistan. Admissions now open. Call +92 300 7303786 to speak with the school office. Safe environment, qualified teachers, academic excellence." />
+  <meta name="keywords" content="Best Middle School on Khanpur Road, School near Khanpur Road Pakistan, Admissions Open Middle School, Shaheen Public School Admissions, Middle School Khanpur Road" />
+  <link rel="preconnect" href="https://cdn.tailwindcss.com" />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <title>Shaheen Public School (Middle School) – Admissions Open | Khanpur Road</title>  <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 reveal">
+  
+    <figure class="group rounded-2xl �">
+      <figcaption>
+        <div class="font-bold �">Classroom Activity</div>
+        <div class="text-sm �">Active learning and engagement.</div>
+      </figcaption>
+    </figure>
+  
+    <figure class="group rounded-2xl overflow-hidden card">
+      <figcaption class="p-4">
+        <div class="font-bold text-navy-900">Your caption</div>
+        <div class="text-sm text-navy-900/70">A short description.</div>
+      </figcaption>
+    </figure>
+  
+    <!-- �other figures� -->
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#071426',
+              900: '#0b1f3a',
+              800: '#102a4a',
+              700: '#16365d'
+            },
+            gold: {
+              500: '#d4af37',
+              600: '#c59b1d'
+            }
+          },
+          boxShadow: {
+            soft: '0 12px 30px rgba(11, 31, 58, 0.12)',
+            glow: '0 18px 55px rgba(212, 175, 55, 0.18)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root{
+      --navy:#0b1f3a;
+      --gold:#d4af37;
+      --gold2:#c59b1d;
+    }
+    html { scroll-behavior:smooth; }
+    body {
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color: #0b1f3a;
+    }
+    .grid-bg{
+      background-image:
+        radial-gradient(circle at 20% 10%, rgba(212,175,55,0.14), transparent 35%),
+        radial-gradient(circle at 70% 20%, rgba(11,31,58,0.12), transparent 40%),
+        linear-gradient(180deg, rgba(11,31,58,0.04), transparent 35%),
+        linear-gradient(90deg, rgba(11,31,58,0.04) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(11,31,58,0.04) 1px, transparent 1px);
+      background-size: auto, auto, auto, 36px 36px, 36px 36px;
+      background-position: center;
+    }
+    .glass {
+      background: rgba(255,255,255,0.72);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(11,31,58,0.10);
+    }
+    .btn-primary {
+      background: linear-gradient(180deg, var(--gold), var(--gold2));
+      color: #0b1f3a;
+      box-shadow: 0 14px 35px rgba(212,175,55,0.22);
+      border: 1px solid rgba(11,31,58,0.15);
+      transition: transform .15s ease, filter .15s ease, box-shadow .2s ease;
+    }
+    .btn-primary:hover { transform: translateY(-1px); filter: brightness(1.02); box-shadow: 0 18px 44px rgba(212,175,55,0.26); }
+    .btn-primary:active { transform: translateY(0px) scale(0.99); }
+    .btn-secondary {
+      background: rgba(11,31,58,0.06);
+      color: var(--navy);
+      border: 1px solid rgba(11,31,58,0.16);
+      transition: transform .15s ease, background .15s ease;
+    }
+    .btn-secondary:hover { background: rgba(11,31,58,0.09); transform: translateY(-1px); }
+    .section-title {
+      letter-spacing: -0.02em;
+    }
+    .badge {
+      border: 1px solid rgba(11,31,58,0.12);
+      background: rgba(255,255,255,0.7);
+    }
+    .card {
+      border: 1px solid rgba(11,31,58,0.10);
+      background: #ffffff;
+      box-shadow: 0 10px 24px rgba(11,31,58,0.08);
+    }
+    .card:hover { box-shadow: 0 16px 38px rgba(11,31,58,0.11); }
+    .ring-gold { box-shadow: 0 0 0 6px rgba(212,175,55,0.14); }
+    .focus-ring:focus {
+      outline: none;
+      box-shadow: 0 0 0 4px rgba(212,175,55,0.28);
+      border-color: rgba(212,175,55,0.7) !important;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity .6s ease, transform .6s ease;
+    }
+    .reveal.in {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .shimmer {
+      position: relative;
+      overflow: hidden;
+    }
+    .shimmer::after{
+      content:"";
+      position:absolute; inset:-60% -40%;
+      background: linear-gradient(115deg, transparent 40%, rgba(255,255,255,0.35) 50%, transparent 60%);
+      transform: translateX(-40%);
+      animation: shine 3.2s ease-in-out infinite;
+      pointer-events:none;
+    }
+    @keyframes shine {
+      0% { transform: translateX(-55%) rotate(0.001deg); opacity: 0; }
+      20% { opacity: 0.9; }
+      55% { transform: translateX(55%) rotate(0.001deg); opacity: 0.2; }
+      100% { transform: translateX(55%) rotate(0.001deg); opacity: 0; }
+    }
+    .sr-only-focusable:active, .sr-only-focusable:focus {
+      position: static !important;
+      width: auto !important; height: auto !important;
+      margin: 0 !important; overflow: visible !important;
+      clip: auto !important;
+      white-space: normal !important;
+    }
+    .toast {
+      transform: translateY(12px);
+      opacity: 0;
+      transition: transform .25s ease, opacity .25s ease;
+    }
+    .toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    /* Make iframe map responsive */
+    .map-wrap { position: relative; padding-top: 56.25%; border-radius: 16px; overflow: hidden; }
+    .map-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  </style>
+</head>
+
+<body class="bg-white">
+  <a href="#admissions" class="sr-only sr-only-focusable px-4 py-2 rounded-lg btn-primary inline-block m-3">Skip to admissions form</a>
+
+  <!-- Sticky Header -->
+  <header id="siteHeader" class="fixed top-0 left-0 right-0 z-50">
+    <div class="glass">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between py-3">
+          <a href="#top" class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-navy-900 text-white grid place-items-center shadow-soft">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 3l9 6-9 6-9-6 9-6Z" stroke="#d4af37" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M3 9v8l9 6 9-6V9" stroke="white" stroke-width="2" stroke-linejoin="round" opacity="0.9"/>
+              </svg>
+            <div class="leading-tight">
+              <div class="font-semibold text-navy-900">Shaheen Public School</div>
+              <div class="text-xs text-navy-900/70">Middle School • Khanpur Road</div>
+          </a>
+
+          <nav class="hidden md:flex items-center gap-6 text-sm text-navy-900/80">
+            <a class="hover:text-navy-900" href="#about">About</a>
+            <a class="hover:text-navy-900" href="#programs">Program</a>
+            <a class="hover:text-navy-900" href="#gallery">Gallery</a>
+            <a class="hover:text-navy-900" href="#testimonials">Testimonials</a>
+            <a class="hover:text-navy-900" href="#contact">Contact</a>
+          </nav>
+
+          <div class="flex items-center gap-3">
+            <a href="tel:+923007303786" class="hidden sm:inline-flex items-center gap-2 px-3 py-2 rounded-xl btn-secondary text-sm font-semibold">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M8 3H6a2 2 0 0 0-2 2c0 9.389 7.611 17 17 17a2 2 0 0 0 2-2v-2a2 2 0 0 0-1.586-1.954l-3-0.667a2 2 0 0 0-2.078.897l-0.9 1.35a14.04 14.04 0 0 1-6.03-6.03l1.35-0.9a2 2 0 0 0 .897-2.078l-0.667-3A2 2 0 0 0 8 3Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>+92 300 7303786</span>
+            </a>
+            <a href="#admissions" class="inline-flex items-center gap-2 px-3 py-2 rounded-xl btn-primary text-sm font-extrabold shimmer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M4 19.5V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v13.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M16 2v4M8 2v4M4 10h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Apply Now
+            </a>
+
+            <button id="menuBtn" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl btn-secondary" aria-label="Open menu" aria-expanded="false">
+              <svg id="menuIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+
+        <!-- Mobile nav -->
+        <div id="mobileNav" class="md:hidden hidden pb-3">
+          <div class="grid gap-2 text-sm text-navy-900/85">
+            <a class="px-3 py-2 rounded-xl hover:bg-navy-900/5" href="#about">About</a>
+            <a class="px-3 py-2 rounded-xl hover:bg-navy-900/5" href="#programs">Program</a>
+            <a class="px-3 py-2 rounded-xl hover:bg-navy-900/5" href="#gallery">Gallery</a>
+            <a class="px-3 py-2 rounded-xl hover:bg-navy-900/5" href="#testimonials">Testimonials</a>
+            <a class="px-3 py-2 rounded-xl hover:bg-navy-900/5" href="#contact">Contact</a>
+            <a class="px-3 py-2 rounded-xl btn-secondary font-semibold" href="tel:+923007303786">Call: +92 300 7303786</a>
+  </header>
+
+  <!-- Mobile sticky call bar -->
+  <div class="fixed bottom-0 left-0 right-0 z-50 md:hidden">
+    <div class="mx-auto max-w-7xl px-4 pb-4">
+      <div class="glass rounded-2xl shadow-soft p-3 flex items-center gap-2">
+        <a href="tel:+923007303786" class="flex-1 inline-flex items-center justify-center gap-2 py-3 rounded-xl btn-primary font-extrabold">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M8 3H6a2 2 0 0 0-2 2c0 9.389 7.611 17 17 17a2 2 0 0 0 2-2v-2a2 2 0 0 0-1.586-1.954l-3-0.667a2 2 0 0 0-2.078.897l-0.9 1.35a14.04 14.04 0 0 1-6.03-6.03l1.35-0.9a2 2 0 0 0 .897-2.078l-0.667-3A2 2 0 0 0 8 3Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="https://wa.me/923007303786" target="_blank" rel="noopener" class="w-12 h-12 rounded-xl btn-secondary grid place-items-center" aria-label="WhatsApp">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20 11.6a8 8 0 0 1-12.1 6.9L4 20l1.6-3.7A8 8 0 1 1 20 11.6Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M9.2 9.6c.1-.3.3-.4.6-.4h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .5-.2.6l-.6.5c.6 1.1 1.5 2 2.6 2.6l.5-.6c.2-.2.4-.3.6-.2l1.5.6c.3.1.4.3.4.5v.5c0 .3-.1.5-.4.6-.6.3-1.6.5-2.7.1-1.7-.6-3.6-2.4-4.2-4.2-.4-1.1-.2-2.1.1-2.7Z" fill="currentColor" opacity="0.9"/>
+          </svg>
+        </a>
+
+  <main id="top" class="pt-[84px] md:pt-[92px]">
+    <!-- Hero -->
+    <section class="grid-bg">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 sm:py-14 lg:py-16">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-6 reveal">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full badge text-xs font-semibold text-navy-900/85">
+              <span class="w-2 h-2 rounded-full bg-gold-500"></span>
+              Admissions Now Open • Middle School
+
+            <h1 class="mt-4 text-4xl sm:text-5xl font-extrabold section-title text-navy-900 leading-tight">
+              Building Bright Futures at Shaheen Public School
+            </h1>
+
+            <p class="mt-4 text-base sm:text-lg text-navy-900/75 max-w-xl">
+              Quality Middle School Education on Khanpur Road – Admissions Now Open
+            </p>
+
+            <div class="mt-6 flex flex-col sm:flex-row gap-3">
+              <a href="tel:+923007303786" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl btn-primary font-extrabold">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M8 3H6a2 2 0 0 0-2 2c0 9.389 7.611 17 17 17a2 2 0 0 0 2-2v-2a2 2 0 0 0-1.586-1.954l-3-0.667a2 2 0 0 0-2.078.897l-0.9 1.35a14.04 14.04 0 0 1-6.03-6.03l1.35-0.9a2 2 0 0 0 .897-2.078l-0.667-3A2 2 0 0 0 8 3Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Call Now: +92 300 7303786
+              </a>
+              <a href="#admissions" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl btn-secondary font-bold">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M4 19.5V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v13.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M16 2v4M8 2v4M4 10h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Apply for Admission
+              </a>
+
+            <div class="mt-7 grid sm:grid-cols-2 gap-3 max-w-xl">
+              <div class="flex items-start gap-3 p-4 rounded-2xl card">
+                <div class="w-10 h-10 rounded-xl bg-navy-900 text-white grid place-items-center">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M20 6 9 17l-5-5" stroke="#d4af37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                <div>
+                  <div class="font-bold text-navy-900">Qualified Teachers</div>
+                  <div class="text-sm text-navy-900/70">Experienced staff focused on student growth.</div>
+              <div class="flex items-start gap-3 p-4 rounded-2xl card">
+                <div class="w-10 h-10 rounded-xl bg-navy-900 text-white grid place-items-center">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V6l-8-3-8 3v6c0 6 8 10 8 10Z" stroke="#d4af37" stroke-width="2.2" stroke-linejoin="round"/>
+                  </svg>
+                <div>
+                  <div class="font-bold text-navy-900">Safe Environment</div>
+                  <div class="text-sm text-navy-900/70">Discipline, security, and a caring campus.</div>
+              <div class="flex items-start gap-3 p-4 rounded-2xl card">
+                <div class="w-10 h-10 rounded-xl bg-navy-900 text-white grid place-items-center">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 21s-7-4.5-7-11V6l7-3 7 3v4c0 6.5-7 11-7 11Z" stroke="#d4af37" stroke-width="2.2" stroke-linejoin="round"/>
+                    <path d="M9 12h6M12 9v6" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                <div>
+                  <div class="font-bold text-navy-900">Character Building</div>
+                  <div class="text-sm text-navy-900/70">Values-based learning and respectful conduct.</div>
+              <div class="flex items-start gap-3 p-4 rounded-2xl card">
+                <div class="w-10 h-10 rounded-xl bg-navy-900 text-white grid place-items-center">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M4 19.5V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v13.5" stroke="#d4af37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M8 8h8M8 12h8M8 16h6" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.95"/>
+                  </svg>
+                <div>
+                  <div class="font-bold text-navy-900">Academic Excellence</div>
+                  <div class="text-sm text-navy-900/70">Strong fundamentals and exam preparation.</div>
+
+            <div class="mt-6 flex flex-wrap gap-2 text-xs text-navy-900/70">
+              <span class="px-3 py-1.5 rounded-full badge">Serving Families in Khanpur Road Area</span>
+              <span class="px-3 py-1.5 rounded-full badge">Admissions Guidance Call Back</span>
+              <span class="px-3 py-1.5 rounded-full badge">Parent-Focused Support</span>
+
+          <div class="lg:col-span-6 reveal">
+            <div class="relative">
+              <div class="absolute -inset-3 sm:-inset-5 rounded-[28px] bg-gradient-to-br from-gold-500/30 via-transparent to-navy-900/10 blur-2xl"></div>
+              <div class="relative rounded-[28px] overflow-hidden shadow-soft ring-gold">
+                <img
+                  src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1400&q=80"
+                  alt="Students learning in a classroom"
+                  class="w-full h-[320px] sm:h-[420px] object-cover"
+                  loading="eager"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-navy-900/55 via-navy-900/10 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 right-0 p-5 sm:p-6">
+                  <div class="glass rounded-2xl p-4">
+                    <div class="flex items-center justify-between gap-4">
+                      <div>
+                        <div class="text-sm font-semibold text-navy-900">Admissions Office</div>
+                        <div class="text-xs text-navy-900/70">Fast responses • Call during school hours</div>
+                      <a href="tel:+923007303786" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl btn-primary font-extrabold">
+                        Call
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                          <path d="M8 3H6a2 2 0 0 0-2 2c0 9.389 7.611 17 17 17a2 2 0 0 0 2-2v-2a2 2 0 0 0-1.586-1.954l-3-0.667a2 2 0 0 0-2.078.897l-0.9 1.35a14.04 14.04 0 0 1-6.03-6.03l1.35-0.9a2 2 0 0 0 .897-2.078l-0.667-3A2 2 0 0 0 8 3Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                      </a>
+                    <div class="mt-3 text-xs text-navy-900/75">
+                      Address: X848+XHJ, Khanpur Rd, Pakistan
+
+              <div class="mt-4 grid grid-cols-3 gap-3">
+                <div class="card rounded-2xl p-4 text-center">
+                  <div class="text-2xl font-extrabold text-navy-900">Middle</div>
+                  <div class="text-xs text-navy-900/70">School Focus</div>
+                <div class="card rounded-2xl p-4 text-center">
+                  <div class="text-2xl font-extrabold text-navy-900">Safe</div>
+                  <div class="text-xs text-navy-900/70">Discipline & Care</div>
+                <div class="card rounded-2xl p-4 text-center">
+                  <div class="text-2xl font-extrabold text-navy-900">Strong</div>
+                  <div class="text-xs text-navy-900/70">Exam Prep</div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-14 sm:py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-5 reveal">
+            <h2 class="text-3xl sm:text-4xl font-extrabold section-title text-navy-900">
+              Why Parents Trust Shaheen Public School
+            </h2>
+            <p class="mt-4 text-navy-900/75 leading-relaxed">
+              We combine discipline, strong academics, and character-building values to help students grow with confidence. Our focus is a safe campus, respectful conduct, and consistent guidance from experienced teachers—so parents feel assured and students stay motivated.
+            </p>
+            <div class="mt-6 flex flex-col gap-3">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gold-500/20 text-navy-900 grid place-items-center border border-navy-900/10">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 2 2 7l10 5 10-5-10-5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                    <path d="M2 17l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                    <path d="M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                  </svg>
+                <div>
+                  <div class="font-bold text-navy-900">Structured learning, consistent discipline</div>
+                  <div class="text-sm text-navy-900/70">Clear routines help students stay focused and confident.</div>
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gold-500/20 text-navy-900 grid place-items-center border border-navy-900/10">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V6l-8-3-8 3v6c0 6 8 10 8 10Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                    <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                <div>
+                  <div class="font-bold text-navy-900">Safe campus, parent peace of mind</div>
+                  <div class="text-sm text-navy-900/70">Student wellbeing is always a top priority.</div>
+
+          <div class="lg:col-span-7 reveal">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="card rounded-2xl p-6 transition-all">
+                <div class="flex items-center gap-3">
+                  <div class="w-12 h-12 rounded-2xl bg-navy-900 text-white grid place-items-center">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M4 19.5V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v13.5" stroke="#d4af37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                      <path d="M8 8h8M8 12h8M8 16h6" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.95"/>
+                    </svg>
+                  <div class="font-extrabold text-navy-900">Modern Classrooms</div>
+                <p class="mt-3 text-sm text-navy-900/70">Comfortable learning spaces that support attention and participation.</p>
+
+              <div class="card rounded-2xl p-6 transition-all">
+                <div class="flex items-center gap-3">
+                  <div class="w-12 h-12 rounded-2xl bg-navy-900 text-white grid place-items-center">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M12 3l9 6-9 6-9-6 9-6Z" stroke="#d4af37" stroke-width="2" stroke-linejoin="round"/>
+                      <path d="M3 9v8l9 6 9-6V9" stroke="white" stroke-width="2" stroke-linejoin="round" opacity="0.95"/>
+                    </svg>
+                  <div class="font-extrabold text-navy-900">Structured Curriculum</div>
+                <p class="mt-3 text-sm text-navy-900/70">Clear learning goals and steady progress across core subjects.</p>
+
+              <div class="card rounded-2xl p-6 transition-all">
+                <div class="flex items-center gap-3">
+                  <div class="w-12 h-12 rounded-2xl bg-navy-900 text-white grid place-items-center">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M7 20h10M9 16V4h6v12" stroke="#d4af37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                      <path d="M8 10h8" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.95"/>
+                    </svg>
+                  <div class="font-extrabold text-navy-900">Student Activities</div>
+                <p class="mt-3 text-sm text-navy-900/70">Confidence-building activities that support teamwork and leadership.</p>
+
+              <div class="card rounded-2xl p-6 transition-all">
+                <div class="flex items-center gap-3">
+                  <div class="w-12 h-12 rounded-2xl bg-navy-900 text-white grid place-items-center">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M21 10c0 6-9 12-9 12S3 16 3 10a9 9 0 1 1 18 0Z" stroke="#d4af37" stroke-width="2" stroke-linejoin="round"/>
+                      <path d="M12 13a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" stroke="white" stroke-width="2" opacity="0.95"/>
+                    </svg>
+                  <div class="font-extrabold text-navy-900">School Trips & Events</div>
+                <p class="mt-3 text-sm text-navy-900/70">Educational visits and events that make learning memorable.</p>
+
+            <div class="mt-6 p-5 rounded-2xl bg-navy-900 text-white shadow-soft">
+              <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                <div>
+                  <div class="font-extrabold text-lg">Need quick admissions guidance?</div>
+                  <div class="text-sm text-white/80">Call the office now or submit the form for a callback.</div>
+                <div class="flex gap-3">
+                  <a href="tel:+923007303786" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl btn-primary font-extrabold">
+                    Call Office
+                  </a>
+                  <a href="#admissions" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 border border-white/15 hover:bg-white/15 font-bold">
+                    Request Callback
+                  </a>
+
+    </section>
+
+    <!-- Programs -->
+    <section id="programs" class="py-14 sm:py-16 bg-navy-900 text-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-5 reveal">
+            <h2 class="text-3xl sm:text-4xl font-extrabold section-title">
+              Our Middle School Program
+            </h2>
+            <p class="mt-4 text-white/80 leading-relaxed">
+              A balanced program designed for strong concepts, consistent practice, and exam readiness—supported by co-curricular activities that build confidence and communication.
+            </p>
+            <div class="mt-6 grid gap-3">
+              <div class="flex items-start gap-3 p-4 rounded-2xl bg-white/6 border border-white/10">
+                <div class="w-10 h-10 rounded-xl bg-gold-500/20 text-gold-500 grid place-items-center border border-gold-500/20">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 20h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4 1 1-4 11.5-11.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                  </svg>
+                <div>
+                  <div class="font-bold">Grades Offered</div>
+                  <div class="text-sm text-white/80">Middle School level (please confirm exact grades with the office).</div>
+              <div class="flex items-start gap-3 p-4 rounded-2xl bg-white/6 border border-white/10">
+                <div class="w-10 h-10 rounded-xl bg-gold-500/20 text-gold-500 grid place-items-center border border-gold-500/20">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M4 19.5V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v13.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M8 8h8M8 12h8M8 16h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                <div>
+                  <div class="font-bold">Curriculum & Subjects</div>
+                  <div class="text-sm text-white/80">Core academics with structured homework and practice.</div>
+              <div class="flex items-start gap-3 p-4 rounded-2xl bg-white/6 border border-white/10">
+                <div class="w-10 h-10 rounded-xl bg-gold-500/20 text-gold-500 grid place-items-center border border-gold-500/20">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 2v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M12 22a10 10 0 1 1 0-20 10 10 0 0 1 0 20Z" stroke="currentColor" stroke-width="2"/>
+                  </svg>
+                <div>
+                  <div class="font-bold">Exam Preparation</div>
+                  <div class="text-sm text-white/80">Regular assessments, revision plans, and focused support.</div>
+
+            <div class="mt-7 flex flex-col sm:flex-row gap-3">
+              <a href="tel:+923007303786" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl btn-primary font-extrabold">
+                Speak With School Office
+              </a>
+              <a href="#admissions" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-white/10 border border-white/15 hover:bg-white/15 font-bold">
+                Request Admission Call Back
+              </a>
+
+          <div class="lg:col-span-7 reveal">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <!-- Subject cards -->
+              <div class="rounded-2xl bg-white/6 border border-white/10 p-5">
+                <div class="flex items-center gap-3">
+                  <div class="w-12 h-12 rounded-2xl bg-white/10 grid place-items-center text-gold-500 border border-white/10">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M12 2v20M2 12h20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                      <path d="M7 7h0M17 17h0" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+                    </svg>
+                  <div class="font-extrabold text-white">Mathematics</div>
+                <p class="mt-3 text-sm text-white/80">Concept clarity, practice sets, and problem-solving confidence.</p>
+
+              <div class="rounded-2xl bg-white/6 border border-white/10 p-5">
+                <div class="flex items-center gap-3">
+                  <div class="w-12 h-12 rounded-2xl bg-white/10 grid place-items-center text-gold-500 border border-white/10">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                      <path d="M7 17h10l-1-6a4 4 0 1 0-8 0l-1 6Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                    </svg>
+                  <div class="font-extrabold text-white">Science</div>
+                <p class="mt-3 text-sm text-white/80">Observation, basics of concepts, and practical understanding.</p>
+
+              <div class="rounded-2xl bg-white/6 border border-white/10 p-5">
+                <div class="flex items-center gap-3">
+                  <div class="w-12 h-12 rounded-2xl bg-white/10 grid place-items-center text-gold-500 border border-white/10">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M4 19.5V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v13.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                      <path d="M8 8h8M8 12h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                  <div class="font-extrabold text-white">English & Urdu</div>
+                <p class="mt-3 text-sm text-white/80">Reading, writing, grammar, and communication skills.</p>
+
+              <div class="rounded-2xl bg-white/6 border border-white/10 p-5">
+                <div class="flex items-center gap-3">
+                  <div class="w-12 h-12 rounded-2xl bg-white/10 grid place-items-center text-gold-500 border border-white/10">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M12 21s8-4 8-10V6l-8-3-8 3v6c0 6 8 10 8 10Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                      <path d="M9.5 10.5h5M9.5 13.5h5" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+                    </svg>
+                  <div class="font-extrabold text-white">Islamic Studies & Ethics</div>
+                <p class="mt-3 text-sm text-white/80">Respect, responsibility, and values-based character building.</p>
+
+              <div class="rounded-2xl bg-white/6 border border-white/10 p-5 sm:col-span-2">
+                <div class="flex items-center justify-between gap-4">
+                  <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 rounded-2xl bg-white/10 grid place-items-center text-gold-500 border border-white/10">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M6 20V10a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v10" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                        <path d="M9 8V6a3 3 0 0 1 6 0v2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M10 13h4M10 16h4" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+                      </svg>
+                    <div>
+                      <div class="font-extrabold text-white">Co-curricular Activities</div>
+                      <div class="text-sm text-white/80">Sports, assemblies, events, and teamwork-building activities.</div>
+                  <a href="#gallery" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/10 border border-white/15 hover:bg-white/15 font-bold">
+                    View Gallery
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </a>
+
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="py-14 sm:py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 reveal">
+          <div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold section-title text-navy-900">Gallery</h2>
+            <p class="mt-3 text-navy-900/75 max-w-2xl">
+              A glimpse into learning, events, and student life—classroom activity, morning assembly, sports, and school trips (including Shahi Qila, Multan references).
+            </p>
+          <a href="#admissions" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl btn-primary font-extrabold w-full md:w-auto">
+            Request Admission Call Back
+          </a>
+
+          <figure class="group rounded-2xl overflow-hidden card">
+            <img class="w-full h-56 object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                 src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80"
+                 alt="Classroom activity" loading="lazy">
+            <figcaption class="p-4">
+              <div class="font-bold text-navy-900">Classroom Activity</div>
+              <div class="text-sm text-navy-900/70">Active learning and engagement.</div>
+            </figcaption>
+          </figure>
+
+          <figure class="group rounded-2xl overflow-hidden card">
+            <img class="w-full h-56 object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                 src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80"
+                 alt="Morning assembly" loading="lazy">
+            <figcaption class="p-4">
+              <div class="font-bold text-navy-900">Morning Assembly</div>
+              <div class="text-sm text-navy-900/70">Discipline, unity, and motivation.</div>
+            </figcaption>
+          </figure>
+
+          <figure class="group rounded-2xl overflow-hidden card">
+            <img class="w-full h-56 object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                 src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=1200&q=80"
+                 alt="Sports and fitness" loading="lazy">
+            <figcaption class="p-4">
+              <div class="font-bold text-navy-900">Sports</div>
+              <div class="text-sm text-navy-900/70">Energy, teamwork, and confidence.</div>
+            </figcaption>
+          </figure>
+
+          <figure class="group rounded-2xl overflow-hidden card">
+            <img class="w-full h-56 object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                 src="https://images.unsplash.com/photo-1519452575417-564c1401ecc0?auto=format&fit=crop&w=1200&q=80"
+                 alt="School event" loading="lazy">
+            <figcaption class="p-4">
+              <div class="font-bold text-navy-900">Events</div>
+              <div class="text-sm text-navy-900/70">Celebrations and student showcases.</div>
+            </figcaption>
+          </figure>
+
+          <figure class="group rounded-2xl overflow-hidden card">
+            <img class="w-full h-56 object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                 src="https://images.unsplash.com/photo-1520975958225-774b15c1f7b5?auto=format&fit=crop&w=1200&q=80"
+                 alt="School trip" loading="lazy">
+            <figcaption class="p-4">
+              <div class="font-bold text-navy-900">School Trips</div>
+              <div class="text-sm text-navy-900/70">Learning beyond the classroom (e.g., Shahi Qila, Multan).</div>
+            </figcaption>
+          </figure>
+
+          <figure class="group rounded-2xl overflow-hidden card">
+            <img class="w-full h-56 object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                 src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=80"
+                 alt="Study and focus" loading="lazy">
+            <figcaption class="p-4">
+              <div class="font-bold text-navy-900">Academic Focus</div>
+              <div class="text-sm text-navy-900/70">Strong foundations for better results.</div>
+            </figcaption>
+          </figure>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-14 sm:py-16 bg-gradient-to-b from-navy-900/5 to-transparent">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 reveal">
+          <div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold section-title text-navy-900">What Parents Say</h2>
+            <p class="mt-3 text-navy-900/75 max-w-2xl">Trust is built through results, discipline, and care. Here are sample testimonials you can replace with real parent feedback.</p>
+          <div class="flex gap-2">
+            <button id="tPrev" class="w-12 h-12 rounded-xl btn-secondary grid place-items-center" aria-label="Previous testimonial">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M15 18 9 12l6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <button id="tNext" class="w-12 h-12 rounded-xl btn-secondary grid place-items-center" aria-label="Next testimonial">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+
+          <div class="lg:col-span-7">
+            <div class="card rounded-3xl p-7 sm:p-8 h-full">
+              <div class="flex items-start justify-between gap-4">
+                <div class="flex items-center gap-3">
+                  <div class="w-12 h-12 rounded-2xl bg-navy-900 text-white grid place-items-center">
+                    <span class="font-extrabold">SP</span>
+                  <div>
+                    <div id="tName" class="font-extrabold text-navy-900">Parent</div>
+                    <div id="tMeta" class="text-sm text-navy-900/70">Khanpur Road Area</div>
+                <div class="flex items-center gap-1 text-gold-500" aria-label="5 stars">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.3 18.2 21l-1.6-7 5.4-4.7-7.1-.6L12 2 9.1 8.7 2 9.3l5.4 4.7-1.6 7L12 17.3Z"/></svg>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.3 18.2 21l-1.6-7 5.4-4.7-7.1-.6L12 2 9.1 8.7 2 9.3l5.4 4.7-1.6 7L12 17.3Z"/></svg>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.3 18.2 21l-1.6-7 5.4-4.7-7.1-.6L12 2 9.1 8.7 2 9.3l5.4 4.7-1.6 7L12 17.3Z"/></svg>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.3 18.2 21l-1.6-7 5.4-4.7-7.1-.6L12 2 9.1 8.7 2 9.3l5.4 4.7-1.6 7L12 17.3Z"/></svg>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.3 18.2 21l-1.6-7 5.4-4.7-7.1-.6L12 2 9.1 8.7 2 9.3l5.4 4.7-1.6 7L12 17.3Z"/></svg>
+              <p id="tQuote" class="mt-5 text-lg sm:text-xl text-navy-900 leading-relaxed">
+                “We saw a clear improvement in discipline and studies. Teachers are attentive and the environment feels safe.”
+              </p>
+
+              <div class="mt-6 flex flex-wrap gap-2 text-xs text-navy-900/70">
+                <span class="px-3 py-1.5 rounded-full badge">Safety & Discipline</span>
+                <span class="px-3 py-1.5 rounded-full badge">Academic Support</span>
+                <span class="px-3 py-1.5 rounded-full badge">Parent Communication</span>
+
+          <div class="lg:col-span-5">
+            <div class="grid gap-4 h-full">
+              <div class="card rounded-3xl p-6">
+                <div class="font-extrabold text-navy-900">Serving Families in Khanpur Road Area</div>
+                <p class="mt-2 text-sm text-navy-900/70">A local middle school focused on trust, safety, and strong learning outcomes for your child.</p>
+                <div class="mt-4 flex gap-3">
+                  <a href="tel:+923007303786" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl btn-primary font-extrabold w-full">
+                    Call Now
+                  </a>
+
+              <div class="card rounded-3xl p-6">
+                <div class="font-extrabold text-navy-900">Fast Admissions Support</div>
+                <p class="mt-2 text-sm text-navy-900/70">Submit the form and we’ll call you back to guide you about grades, requirements, and next steps.</p>
+                <a href="#admissions" class="mt-4 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl btn-secondary font-bold w-full">
+                  Apply for Admission
+                </a>
+                <div class="mt-3 text-xs text-navy-900/70">Limited Seats Available – Contact Us Today</div>
+
+    </section>
+
+    <!-- Admissions Form -->
+    <section id="admissions" class="py-14 sm:py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-5 reveal">
+            <h2 class="text-3xl sm:text-4xl font-extrabold section-title text-navy-900">Enroll Your Child Today</h2>
+            <p class="mt-4 text-navy-900/75 leading-relaxed">
+              Fill out this short form and the admissions office will call you back. For faster help, call now:
+              <a href="tel:+923007303786" class="font-bold text-navy-900 underline decoration-gold-500/60 underline-offset-4">+92 300 7303786</a>.
+            </p>
+
+            <div class="mt-6 p-5 rounded-2xl bg-gradient-to-br from-gold-500/25 via-white to-white border border-navy-900/10 shadow-soft">
+              <div class="flex items-start gap-3">
+                <div class="w-10 h-10 rounded-xl bg-navy-900 text-white grid place-items-center">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V6l-8-3-8 3v6c0 6 8 10 8 10Z" stroke="#d4af37" stroke-width="2.2" stroke-linejoin="round"/>
+                    <path d="M9 12l2 2 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                <div>
+                  <div class="font-extrabold text-navy-900">Limited Seats Available</div>
+                  <div class="text-sm text-navy-900/70">Contact us today to confirm availability and admission steps.</div>
+
+            <div class="mt-6 grid gap-3">
+              <a href="tel:+923007303786" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl btn-primary font-extrabold">
+                📞 Call Now: +92 300 7303786
+              </a>
+              <a href="https://wa.me/923007303786" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl btn-secondary font-bold">
+                WhatsApp Quick Message
+              </a>
+
+          <div class="lg:col-span-7 reveal">
+            <div class="card rounded-3xl p-6 sm:p-8">
+              <form id="admissionForm" class="grid gap-4" novalidate>
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="text-sm font-bold text-navy-900" for="studentName">Student Name</label>
+                    <input id="studentName" name="studentName" type="text" autocomplete="name" required
+                      class="mt-2 w-full px-4 py-3 rounded-2xl border border-navy-900/15 bg-white focus-ring"
+                      placeholder="e.g., Ali Ahmed" />
+                    <p class="mt-1 text-xs text-red-600 hidden" data-err-for="studentName">Please enter the student name.</p>
+                  <div>
+                    <label class="text-sm font-bold text-navy-900" for="parentName">Parent Name</label>
+                    <input id="parentName" name="parentName" type="text" autocomplete="name" required
+                      class="mt-2 w-full px-4 py-3 rounded-2xl border border-navy-900/15 bg-white focus-ring"
+                      placeholder="e.g., Ahmed Khan" />
+                    <p class="mt-1 text-xs text-red-600 hidden" data-err-for="parentName">Please enter the parent name.</p>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="text-sm font-bold text-navy-900" for="grade">Grade Applying For</label>
+                    <select id="grade" name="grade" required
+                      class="mt-2 w-full px-4 py-3 rounded-2xl border border-navy-900/15 bg-white focus-ring">
+                      <option value="" selected>Select grade</option>
+                      <option>Grade 6</option>
+                      <option>Grade 7</option>
+                      <option>Grade 8</option>
+                      <option>Other (confirm by call)</option>
+                    </select>
+                    <p class="mt-1 text-xs text-red-600 hidden" data-err-for="grade">Please select a grade.</p>
+                  <div>
+                    <label class="text-sm font-bold text-navy-900" for="phone">Phone Number</label>
+                    <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required
+                      class="mt-2 w-full px-4 py-3 rounded-2xl border border-navy-900/15 bg-white focus-ring"
+                      placeholder="e.g., 0300 1234567" />
+                    <p class="mt-1 text-xs text-red-600 hidden" data-err-for="phone">Please enter a valid phone number.</p>
+
+                <div>
+                  <label class="text-sm font-bold text-navy-900" for="message">Message</label>
+                  <textarea id="message" name="message" rows="4"
+                    class="mt-2 w-full px-4 py-3 rounded-2xl border border-navy-900/15 bg-white focus-ring"
+                    placeholder="Any questions? (fees, timing, requirements, transport, etc.)"></textarea>
+
+                <div class="flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between pt-2">
+                  <button type="submit" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl btn-primary font-extrabold shimmer">
+                    Request Admission Call Back
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </button>
+                  <div class="text-xs text-navy-900/70">
+                    By submitting, you agree to be contacted by phone/WhatsApp.
+
+                <div class="mt-2 rounded-2xl bg-navy-900/4 border border-navy-900/10 p-4 text-sm text-navy-900/80">
+                  <div class="font-bold text-navy-900">Prefer immediate support?</div>
+                  <div class="mt-1">Tap to call: <a class="font-extrabold underline decoration-gold-500/60 underline-offset-4" href="tel:+923007303786">+92 300 7303786</a></div>
+              </form>
+    </section>
+
+    <!-- Location & Contact -->
+    <section id="contact" class="py-14 sm:py-16 bg-navy-900 text-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-5 reveal">
+            <h2 class="text-3xl sm:text-4xl font-extrabold section-title">Location & Contact</h2>
+            <p class="mt-4 text-white/80 leading-relaxed">
+              Visit us on Khanpur Road or contact the admissions office for availability, requirements, and next steps.
+            </p>
+
+            <div class="mt-6 grid gap-3">
+              <div class="p-5 rounded-2xl bg-white/6 border border-white/10">
+                <div class="text-xs uppercase tracking-wide text-white/70">Address</div>
+                <div class="mt-1 font-bold">X848+XHJ, Khanpur Rd, Pakistan</div>
+              <div class="p-5 rounded-2xl bg-white/6 border border-white/10">
+                <div class="text-xs uppercase tracking-wide text-white/70">Phone</div>
+                <a class="mt-1 font-extrabold text-gold-500 hover:text-gold-500/90" href="tel:+923007303786">+92 300 7303786</a>
+                <div class="mt-2 text-sm text-white/75">Click-to-call enabled for mobile.</div>
+              <div class="p-5 rounded-2xl bg-white/6 border border-white/10">
+                <div class="text-xs uppercase tracking-wide text-white/70">Facebook</div>
+                <a id="fbLink" class="mt-1 font-bold underline decoration-white/30 underline-offset-4 hover:decoration-white/60" href="https://www.facebook.com/" target="_blank" rel="noopener">
+                  Visit Our Facebook Page
+                </a>
+                <div class="mt-2 text-sm text-white/75">Integration included: quick link + page preview below.</div>
+
+            <div class="mt-6 grid sm:grid-cols-2 gap-3">
+              <a href="tel:+923007303786" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl btn-primary font-extrabold">
+                 Speak With School Office
+              </a>
+              <a href="#admissions" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-white/10 border border-white/15 hover:bg-white/15 font-bold">
+                 Apply for Admission
+              </a>
+
+          <div class="lg:col-span-7 reveal">
+            <div class="grid gap-4">
+              <div class="map-wrap shadow-soft border border-white/10">
+                <iframe
+                  title="Google Map - Shaheen Public School (Middle School)"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  src="https://www.google.com/maps?q=X848%2BXHJ%2C%20Khanpur%20Rd%2C%20Pakistan&output=embed">
+                </iframe>
+
+              <div class="grid md:grid-cols-2 gap-4">
+                <div class="rounded-3xl bg-white/6 border border-white/10 p-5">
+                  <div class="font-extrabold">Quick Directions</div>
+                  <p class="mt-2 text-sm text-white/80">Use the map to open navigation. If you need help, call and we’ll guide you.</p>
+                  <a class="mt-4 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl btn-primary font-extrabold w-full"
+                     href="https://www.google.com/maps?q=X848%2BXHJ%2C%20Khanpur%20Rd%2C%20Pakistan"
+                     target="_blank" rel="noopener">
+                    Open in Google Maps
+                  </a>
+
+                <div class="rounded-3xl bg-white/6 border border-white/10 p-5">
+                  <div class="font-extrabold">Facebook Page Preview</div>
+                  <p class="mt-2 text-sm text-white/80">If the embedded preview doesn’t load, use the link to open Facebook.</p>
+                  <div class="mt-4 rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+                    <iframe
+                      title="Facebook Page Plugin"
+                      loading="lazy"
+                      allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+                      class="w-full h-[280px]"
+                      style="border:0; overflow:hidden;"
+                      src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Ffacebook&tabs=timeline&width=500&height=280&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=true&appId">
+                    </iframe>
+                  <div class="mt-3 text-xs text-white/70">Replace the Facebook URL with the school’s official page link.</div>
+
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 border-t border-navy-900/10">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-12 gap-6 items-start">
+          <div class="md:col-span-5">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-navy-900 text-white grid place-items-center shadow-soft">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M12 3l9 6-9 6-9-6 9-6Z" stroke="#d4af37" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M3 9v8l9 6 9-6V9" stroke="white" stroke-width="2" stroke-linejoin="round" opacity="0.9"/>
+                </svg>
+              <div>
+                <div class="font-extrabold text-navy-900">Shaheen Public School (Middle School)</div>
+                <div class="text-sm text-navy-900/70">Khanpur Road, Pakistan</div>
+            <p class="mt-4 text-sm text-navy-900/70 max-w-lg">
+              Optimized for parents searching for the best middle school on Khanpur Road—safe environment, strong academics, and admissions support.
+            </p>
+
+          <div class="md:col-span-3">
+            <div class="font-bold text-navy-900">Quick Links</div>
+            <div class="mt-3 grid gap-2 text-sm text-navy-900/75">
+              <a class="hover:text-navy-900" href="#about">About</a>
+              <a class="hover:text-navy-900" href="#programs">Program</a>
+              <a class="hover:text-navy-900" href="#gallery">Gallery</a>
+              <a class="hover:text-navy-900" href="#admissions">Admissions</a>
+
+          <div class="md:col-span-4">
+            <div class="font-bold text-navy-900">Contact</div>
+            <div class="mt-3 grid gap-2 text-sm text-navy-900/75">
+              <div><span class="font-semibold text-navy-900">Address:</span> X848+XHJ, Khanpur Rd, Pakistan</div>
+              <div><span class="font-semibold text-navy-900">Phone:</span> <a class="font-extrabold underline decoration-gold-500/60 underline-offset-4" href="tel:+923007303786">+92 300 7303786</a></div>
+              <div><span class="font-semibold text-navy-900">Facebook:</span> <a class="underline decoration-navy-900/25 underline-offset-4" href="https://www.facebook.com/" target="_blank" rel="noopener">Open Page</a></div>
+            <div class="mt-4 flex gap-3">
+              <a href="tel:+923007303786" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl btn-primary font-extrabold">
+                Call Now
+              </a>
+              <a href="#admissions" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl btn-secondary font-bold">
+                Apply
+              </a>
+
+        <div class="mt-8 pt-6 border-t border-navy-900/10 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between text-xs text-navy-900/60">
+          <div>© <span id="year"></span> Shaheen Public School. All rights reserved.</div>
+          <div>SEO Keywords: Best Middle School on Khanpur Road • School near Khanpur Road Pakistan • Admissions Open Middle School</div>
+    </footer>
+
+    <!-- Confirmation Modal -->
+    <div id="confirmationModal" class="fixed inset-0 bg-black/40 backdrop-blur-sm z-[70] hidden flex items-center justify-center p-4">
+      <div class="bg-white rounded-3xl shadow-2xl max-w-md w-full p-8">
+        <div class="w-16 h-16 rounded-2xl bg-green-100 text-green-600 grid place-items-center mx-auto mb-4">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        <h3 class="text-2xl font-extrabold text-navy-900 text-center mb-2">Request Confirmed!</h3>
+        <p class="text-navy-900/75 text-center mb-6">Your admission request has been received. The school office will contact you shortly.</p>
+        <div id="confirmDetails" class="bg-navy-900/4 rounded-2xl p-4 mb-6 text-sm text-navy-900/80">
+          <div class="font-bold text-navy-900 mb-3">Your Details:</div>
+          <div class="space-y-2">
+            <div><span class="font-semibold">Student:</span> <span id="confirmStudent"></span></div>
+            <div><span class="font-semibold">Parent:</span> <span id="confirmParent"></span></div>
+            <div><span class="font-semibold">Grade:</span> <span id="confirmGrade"></span></div>
+            <div><span class="font-semibold">Phone:</span> <span id="confirmPhone"></span></div>
+        <div class="flex gap-3">
+          <button id="confirmClose" class="flex-1 px-4 py-3 rounded-2xl btn-primary font-extrabold">Close</button>
+          <a href="https://wa.me/923007303786" target="_blank" rel="noopener" class="flex-1 px-4 py-3 rounded-2xl btn-secondary font-bold text-center">WhatsApp</a>
+
+    <!-- Toast -->
+    <div class="fixed top-[92px] right-4 z-[60] max-w-[92vw]">
+      <div id="toast" class="toast glass rounded-2xl shadow-soft p-4 border border-navy-900/10">
+        <div class="flex items-start gap-3">
+          <div class="w-10 h-10 rounded-xl bg-navy-900 text-white grid place-items-center">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5" stroke="#d4af37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          <div>
+            <div class="font-extrabold text-navy-900">Request received</div>
+            <div id="toastMsg" class="text-sm text-navy-900/70">We’ll contact you shortly.</div>
+          <button id="toastClose" class="ml-2 w-9 h-9 rounded-xl btn-secondary grid place-items-center" aria-label="Close notification">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M18 6 6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+
+  </main>
+
+  <script>
+    // Utilities
+    const $ = (s, el = document) => el.querySelector(s);
+    const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
+
+    // Year
+    const yearEl = $("#year");
+    if (yearEl) {
+      yearEl.textContent = new Date().getFullYear();
+    }
+
+    // Mobile menu
+    const menuBtn = $("#menuBtn");
+    const mobileNav = $("#mobileNav");
+    if (menuBtn && mobileNav) {
+      menuBtn.addEventListener("click", () => {
+        const isHidden = mobileNav.classList.contains("hidden");
+        mobileNav.classList.toggle("hidden");
+        menuBtn.setAttribute("aria-expanded", String(isHidden));
+      });
+
+      $$("#mobileNav a").forEach((a) =>
+        a.addEventListener("click", () => {
+          mobileNav.classList.add("hidden");
+          menuBtn.setAttribute("aria-expanded", "false");
+        })
+      );
+    }
+
+    // Reveal on scroll
+    const revealEls = $$(".reveal");
+    if (revealEls.length && "IntersectionObserver" in window) {
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.classList.add("in");
+              io.unobserve(e.target);
+            }
+          });
+        },
+        { threshold: 0.12 }
+      );
+      revealEls.forEach((el) => io.observe(el));
+    }
+
+    // Testimonials (simple)
+    const testimonials = [
+      {
+        name: "Parent of Grade 7 Student",
+        meta: "Khanpur Road Area",
+        quote:
+          '"We saw a clear improvement in discipline and studies. Teachers are attentive and the environment feels safe."',
+      },
+      {
+        name: "Mother of Grade 6 Student",
+        meta: "Nearby Community",
+        quote:
+          '"The school communicates well with parents. My child is more confident and regular in homework."',
+      },
+      {
+        name: "Father of Middle School Student",
+        meta: "Khanpur Rd, Pakistan",
+        quote:
+          '"Strong academic focus and good character building. The staff is cooperative and supportive."',
+      },
+    ];
+
+    let tIndex = 0;
+    const tName = $("#tName");
+    const tMeta = $("#tMeta");
+    const tQuote = $("#tQuote");
+    const tPrev = $("#tPrev");
+    const tNext = $("#tNext");
+
+    function renderTestimonial(i) {
+      if (!tName || !tMeta || !tQuote) return;
+      const t = testimonials[i];
+      tName.textContent = t.name;
+      tMeta.textContent = t.meta;
+      tQuote.textContent = t.quote;
+    }
+
+    if (tName && tMeta && tQuote) {
+      renderTestimonial(tIndex);
+    }
+    if (tPrev) {
+      tPrev.addEventListener("click", () => {
+        tIndex = (tIndex - 1 + testimonials.length) % testimonials.length;
+        renderTestimonial(tIndex);
+      });
+    }
+    if (tNext) {
+      tNext.addEventListener("click", () => {
+        tIndex = (tIndex + 1) % testimonials.length;
+        renderTestimonial(tIndex);
+      });
+    }
+
+    // Toast
+    const toast = $("#toast");
+    const toastMsg = $("#toastMsg");
+    const toastClose = $("#toastClose");
+    let toastTimer = null;
+
+    function showToast(message) {
+      if (!toast || !toastMsg) return;
+      toastMsg.textContent = message;
+      toast.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("show"), 4200);
+    }
+
+    if (toastClose && toast) {
+      toastClose.addEventListener("click", () => toast.classList.remove("show"));
+    }
+
+    // Confirmation Modal
+    const confirmationModal = document.getElementById("confirmationModal");
+    const confirmClose = document.getElementById("confirmClose");
+    
+    function showConfirmationModal(studentName, parentName, grade, phone) {
+      if (!confirmationModal) return;
+      document.getElementById("confirmStudent").textContent = studentName;
+      document.getElementById("confirmParent").textContent = parentName;
+      document.getElementById("confirmGrade").textContent = grade;
+      document.getElementById("confirmPhone").textContent = phone;
+      confirmationModal.classList.remove("hidden");
+    }
+    
+    if (confirmClose) {
+      confirmClose.addEventListener("click", () => {
+        confirmationModal.classList.add("hidden");
+      });
+    }
+    
+    if (confirmationModal) {
+      confirmationModal.addEventListener("click", (e) => {
+        if (e.target === confirmationModal) {
+          confirmationModal.classList.add("hidden");
+        }
+      });
+    }
+
+    // Form validation + "submission"
+    const form = $("#admissionForm");
+    const phoneRegex = /^[+]?[\d\s().-]{7,}$/;
+
+    function setErr(id, show) {
+      const el = document.querySelector(`[data-err-for="${id}"]`);
+      if (!el) return;
+      el.classList.toggle("hidden", !show);
+    }
+
+    if (form) {
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const studentName = $("#studentName")?.value.trim() || "";
+        const parentName = $("#parentName")?.value.trim() || "";
+        const grade = $("#grade")?.value.trim() || "";
+        const phone = $("#phone")?.value.trim() || "";
+        const message = $("#message")?.value.trim() || "";
+
+        let ok = true;
+        if (!studentName) {
+          setErr("studentName", true);
+          ok = false;
+        } else setErr("studentName", false);
+        if (!parentName) {
+          setErr("parentName", true);
+          ok = false;
+        } else setErr("parentName", false);
+        if (!grade) {
+          setErr("grade", true);
+          ok = false;
+        } else setErr("grade", false);
+        if (!phone || !phoneRegex.test(phone)) {
+          setErr("phone", true);
+          ok = false;
+        } else setErr("phone", false);
+
+        if (!ok) {
+          showToast("Please complete the highlighted fields.");
+          return;
+        }
+
+        const payload = {
+          studentName,
+          parentName,
+          grade,
+          phone,
+          message,
+          submittedAt: new Date().toISOString(),
+          school: "Shaheen Public School (Middle School)",
+          location: "X848+XHJ, Khanpur Rd, Pakistan",
+        };
+
+        // Store locally (demo). Replace with real endpoint integration.
+        try {
+          const key = "shaheen_admissions_requests";
+          const list = JSON.parse(localStorage.getItem(key) || "[]");
+          list.unshift(payload);
+          localStorage.setItem(key, JSON.stringify(list.slice(0, 20)));
+        } catch (err) {
+          // Ignore storage errors (private mode / quota / blocked storage).
+        }
+
+        form.reset();
+        showToast("? Request submitted successfully!");
+
+        // Show confirmation modal after a short delay
+        setTimeout(() => {
+          showConfirmationModal(studentName, parentName, grade, phone);
+        }, 600);
+        
+        // Send notification to school management
+        sendSMSNotification(studentName, parentName, phone, grade);
+      });
+    }
+
+    // SMS/Notification Function for School Management
+    function sendSMSNotification(studentName, parentName, phone, grade) {
+      const message = `New admission request: ${studentName} (${grade}) - Parent: ${parentName} - Phone: ${phone}`;
+      const schoolPhone = "+923007303786";
+      
+      // TODO: Uncomment and configure your SMS service
+      // OPTION 1: Twilio SMS
+      /*
+      fetch('https://your-backend.com/api/send-sms', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ to: schoolPhone, message: message })
+      }).catch(() => {});
+      */
+      
+      // OPTION 2: Firebase Cloud Messaging
+      /*
+      admin.database().ref('notifications').push({
+        to: schoolPhone,
+        message: message,
+        timestamp: new Date().toISOString()
+      });
+      */
+      
+      // OPTION 3: Custom Backend API
+      /*
+      fetch('/api/notify-admission', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ studentName, parentName, phone, grade })
+      }).catch(() => {});
+      */
+      
+      console.log('School notification:', message);
+      });
+    }
+
+    // Optional: Replace Facebook URL quickly by setting query param ?fb=
+    // Example: site.html?fb=https://www.facebook.com/YourPage
+    (function syncFacebookFromQuery() {
+      const params = new URLSearchParams(location.search);
+      const fb = params.get("fb");
+      if (!fb) return;
+      const safe = fb.startsWith("https://www.facebook.com/") ? fb : null;
+      if (!safe) return;
+
+      const fbLink = $("#fbLink");
+      if (fbLink) {
+        fbLink.href = safe;
+      }
+
+      const plugin = document.querySelector('iframe[title="Facebook Page Plugin"]');
+      if (plugin) {
+        const encoded = encodeURIComponent(safe);
+        plugin.src = `https://www.facebook.com/plugins/page.php?href=${encoded}&tabs=timeline&width=500&height=280&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=true&appId=`;
+      }
+    })();
+  </script>
+</body>
+</html>
